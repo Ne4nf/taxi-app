@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(bash .specify/scripts/bash/create-new-feature.sh:*)",
+      "Bash(bash .specify/scripts/bash/setup-plan.sh:*)",
+      "Bash(bash:*)",
+      "Bash(bd:*)",
+      "Bash(npx create-next-app:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(timeout 10 npm run dev)",
+      "Bash(npm run lint)",
+      "Bash(npm run build:*)"
+    ]
+  }
+}
